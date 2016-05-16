@@ -61,6 +61,6 @@ export default AjaxService.extend({
 Referenced From:
 - [Emberjs Guides Configuring-Ember](https://guides.emberjs.com/v2.4.0/configuring-ember/specifying-url-type/)
 - [ember-cli-apps-on-github-pages](http://osxi.github.io/ember/github/git/2015/09/22/ember-cli-apps-on-github-pages.html)
-- [Ember Guides](https://guides.emberjs.com/v1.12.0/models/the-rest-adapter/)
+- [Ember Guides The-Rest-Adapter](https://guides.emberjs.com/v1.12.0/models/the-rest-adapter/)
 - [ember-ajax docs] (https://github.com/ember-cli/ember-ajax)
 - [GA-WDI-boston Capstone-Project Issue](https://github.com/ga-wdi-boston/capstone-project/issues/141#issuecomment-211729452)
