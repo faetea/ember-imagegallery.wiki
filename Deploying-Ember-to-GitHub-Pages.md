@@ -1,3 +1,5 @@
+### Update Env Config
+
 Update config/environment.js, to specifying the URL Type.
 
 ```
@@ -57,6 +59,8 @@ export default AjaxService.extend({
 > // GET http://api.example.com/users/me
 > request('users/me')
 > ```
+
+### Steps to deploy
 
 1. Create a gh-pages branch locally and check it out.
 
