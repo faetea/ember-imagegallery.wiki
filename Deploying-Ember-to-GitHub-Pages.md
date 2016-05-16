@@ -4,7 +4,7 @@ Update config/environment.js, to specifying the URL Type.
 
 ```
 if (environment === 'production') {
-  ENV.API_HOST = 'https://shielded-bayou-70737.herokuapp.com/';
+  ENV.API_HOST = 'https://shielded-bayou-70737.herokuapp.com';
   ENV.baseURL = '/';
   ENV.locationType = 'hash';
 }
@@ -28,7 +28,7 @@ import ActiveModelAdapter from 'active-model-adapter';
 
 export default ActiveModelAdapter.extend({
   auth: Ember.inject.service(),
-  host: 'https://shielded-bayou-70737.herokuapp.com/',
+  host: 'https://shielded-bayou-70737.herokuapp.com',
 });
 ```
 
@@ -40,7 +40,7 @@ import AjaxService from 'ember-ajax/services/ajax';
 
 export default AjaxService.extend({
   auth: Ember.inject.service(),
-  host: 'https://shielded-bayou-70737.herokuapp.com/',
+  host: 'https://shielded-bayou-70737.herokuapp.com',
 });
 ```
 
