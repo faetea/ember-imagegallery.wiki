@@ -1,5 +1,3 @@
-### Update Env Config
-
 Update config/environment.js, to specifying the URL Type.
 
 ```
