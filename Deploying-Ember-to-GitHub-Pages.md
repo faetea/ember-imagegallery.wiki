@@ -95,3 +95,4 @@ Referenced From:
 - [Deploying a subfolder to gh-pages](https://gist.github.com/cobyism/4730490)
 - [Ember Guides](https://guides.emberjs.com/v1.12.0/models/the-rest-adapter/)
 - [ember-ajax docs] (https://github.com/ember-cli/ember-ajax)
+- [GA-WDI-boston Capstone-Project Issue](https://github.com/ga-wdi-boston/capstone-project/issues/141#issuecomment-211729452)
