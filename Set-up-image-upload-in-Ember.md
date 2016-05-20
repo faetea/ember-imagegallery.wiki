@@ -1,5 +1,7 @@
 Of all the ways to handle file uploads with Ember I chose to use an ember-cli file uploader addon called [ember-cli-file-picker](https://github.com/funkensturm/ember-cli-file-picker).  My Ember client sends the file upload to my Rails API which uses the Paperclip Gem to send it to S3.
 
+Before going through the steps below, first set up your Back-End with S3.
+
 ## ember-cli-file-picker
 
 Install this ember-cli addon into your Ember project repository by running:
