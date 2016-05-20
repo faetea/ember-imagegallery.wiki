@@ -68,6 +68,11 @@ cancelCreate() {
 },
 ```
 
-Reference
+Referenced:
 - [addon_ember-cli-file-picker](https://github.com/funkensturm/ember-cli-file-picker)
 - [mockra_tutorial_ember-s3-file-upload](http://mockra.com/2016/02/13/ember-s3-file-upload)
+
+Other interesting Resources:
+- [timm.io file-input-component-for-emberjs](http://www.timm.io/2015/02/23/file-input-component-for-emberjs.html)
+- [ember-drag-drop-file-upload-the-rightish-way/](https://webcloud.info/blog/2015/03/09/ember-drag-drop-file-upload-the-rightish-way/)
+- [baruch.lubinsky emberuploads3/](http://baruch.lubinsky.co.za/post/2014/09/emberuploads3/)
