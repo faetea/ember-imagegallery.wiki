@@ -1,11 +1,10 @@
 Update config/environment.js, to specifying the URL Type.
-
 ```
-if (environment === 'production') {
-  ENV.API_HOST = 'https://shielded-bayou-70737.herokuapp.com';
-  ENV.baseURL = '/';
-  ENV.locationType = 'hash';
-}
+  if (environment === 'production') {
+    ENV.API_HOST = 'https://shielded-bayou-70737.herokuapp.com';
+    ENV.baseURL = '/';
+    ENV.locationType = 'hash';
+  }
 ```
 
 > ENV.locationType has four options (config/environment.js):
@@ -23,10 +22,11 @@ Add a host to your application adapter
 ```
 import Ember from 'ember';
 import ActiveModelAdapter from 'active-model-adapter';
+import ENV from 'ember-imagegallery/config/environment';
 
 export default ActiveModelAdapter.extend({
   auth: Ember.inject.service(),
-  host: 'https://shielded-bayou-70737.herokuapp.com',
+  host: ENV.API_HOST,
 });
 ```
 
@@ -35,10 +35,11 @@ Also, Add a host to your ajax service
 ```
 import Ember from 'ember';
 import AjaxService from 'ember-ajax/services/ajax';
+import ENV from 'ember-imagegallery/config/environment';
 
 export default AjaxService.extend({
   auth: Ember.inject.service(),
-  host: 'https://shielded-bayou-70737.herokuapp.com',
+  host: ENV.API_HOST,
 });
 ```
 
